@@ -1,0 +1,22 @@
+{
+  "name": "C# (.NET 8) - Web API (Visual Studio Style)",
+  "image": "mcr.microsoft.com/dotnet/sdk:8.0",
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-azuretools.vscode-docker",
+        "ms-dotnettools.vscode-dotnet-runtime"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "csharp.suppressDotnetInstallWarning": true,
+        "omnisharp.useModernNet": true
+      }
+    }
+  },
+  "forwardPorts": [5000, 5001, 7071],
+  "postCreateCommand": "dotnet --version && echo '✅ .NET environment ready!'",
+  "remoteUser": "vscode"
+}
